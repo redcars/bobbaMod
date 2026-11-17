@@ -1,5 +1,6 @@
 package bobba.mod.client
 
+import bobba.mod.client.collections.CoopContributions
 import bobba.mod.client.config.ConfigCommand
 import bobba.mod.client.config.ConfigManager
 import bobba.mod.client.keybinds.KeybindCommands
@@ -46,6 +47,7 @@ object BobbaModClient : ClientModInitializer {
 		KuudraLair.init()
 		RandomMedia.init()
 		CustomScoreboard.init()
+		CoopContributions.init()
 
 		if (FabricLoader.getInstance().isDevelopmentEnvironment) {
 			TestPartyCommand.register()

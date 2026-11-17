@@ -42,6 +42,11 @@ class BobbaConfig : Config() {
 
     @JvmField
     @Expose
+    @Category(name = "Collections", desc = "Co-op contributions in collection tooltips")
+    var collections: CollectionsCategory = CollectionsCategory()
+
+    @JvmField
+    @Expose
     @Category(name = "Kuudra", desc = "Kuudra boss and lair tweaks")
     var kuudra: KuudraCategory = KuudraCategory()
 

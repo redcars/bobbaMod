@@ -28,6 +28,10 @@ object ConfigCommand {
                         ConfigManager.openScreen("world")
                         1
                     })
+                    .then(literal("collections").executes {
+                        ConfigManager.openScreen("collections")
+                        1
+                    })
                     .then(literal("kuudra").executes {
                         ConfigManager.openScreen("kuudra")
                         1
