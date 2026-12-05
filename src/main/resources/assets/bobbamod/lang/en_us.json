@@ -1,4 +1,10 @@
 {
 	"key.category.bobbamod.bobbamod": "BobbaMod",
-	"key.bobbamod.stop_random_media": "Stop random media"
+	"key.bobbamod.stop_random_media": "Stop random media",
+	"key.category.bobbamod.doomscroll": "BobbaMod Doomscroll",
+	"key.bobbamod.doomscroll.toggle": "Show/hide TikTok",
+	"key.bobbamod.doomscroll.interact": "Click and type in TikTok",
+	"key.bobbamod.doomscroll.previous": "Previous TikTok",
+	"key.bobbamod.doomscroll.next": "Next TikTok",
+	"key.bobbamod.doomscroll.like": "Like TikTok"
 }

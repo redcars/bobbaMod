@@ -1,5 +1,6 @@
 package bobba.mod.client.config
 
+import bobba.mod.client.doomscroll.Doomscroll
 import com.google.gson.annotations.Expose
 import io.github.notenoughupdates.moulconfig.Config
 import io.github.notenoughupdates.moulconfig.annotations.Category
@@ -47,6 +48,11 @@ class BobbaConfig : Config() {
 
     @JvmField
     @Expose
+    @Category(name = "Doomscroll", desc = "A TikTok feed on your screen while you play")
+    var doomscroll: DoomscrollCategory = DoomscrollCategory()
+
+    @JvmField
+    @Expose
     @Category(name = "Kuudra", desc = "Kuudra boss and lair tweaks")
     var kuudra: KuudraCategory = KuudraCategory()
 
@@ -64,4 +70,19 @@ class BobbaConfig : Config() {
     @Expose
     @Category(name = "About", desc = "Version info and update settings")
     var about: AboutCategory = AboutCategory()
+
+    override fun executeRunnable(runnableId: Int) {
+        when (runnableId) {
+            RUN_DOOMSCROLL_LAYOUT -> Doomscroll.openLayout()
+            RUN_DOOMSCROLL_RELOAD -> Doomscroll.browser?.reload()
+            RUN_DOOMSCROLL_SIGN_IN -> Doomscroll.openSignIn()
+        }
+    }
+
+    companion object {
+        // Ids for @ConfigEditorButton options, handled in executeRunnable.
+        const val RUN_DOOMSCROLL_LAYOUT = 1
+        const val RUN_DOOMSCROLL_RELOAD = 2
+        const val RUN_DOOMSCROLL_SIGN_IN = 3
+    }
 }
