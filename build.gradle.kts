@@ -15,6 +15,10 @@ repositories {
 		forRepository { maven("https://api.modrinth.com/maven") }
 		filter { includeGroup("maven.modrinth") }
 	}
+	exclusiveContent {
+		forRepository { maven("https://keksuccino.github.io/maven/") }
+		filter { includeGroup("de.keksuccino") }
+	}
 }
 
 loom {
@@ -47,6 +51,12 @@ dependencies {
 	compileOnly("maven.modrinth:watermedia:$watermedia")
 	localRuntime("maven.modrinth:watermedia:$watermedia")
 	localRuntime("maven.modrinth:watermedia-binaries:$watermedia")
+
+	// Optional: Doomscroll needs MCEF, which downloads Chromium on its first launch, so players
+	// opt in by installing it themselves. Not MCEF Modern: its Chromium can't play TikTok videos.
+	val mcef = "de.keksuccino:mcef-fabric:${providers.gradleProperty("mcef_version").get()}"
+	compileOnly(mcef)
+	localRuntime(mcef)
 }
 
 tasks.processResources {

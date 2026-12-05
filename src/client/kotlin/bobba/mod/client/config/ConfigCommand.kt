@@ -32,6 +32,10 @@ object ConfigCommand {
                         ConfigManager.openScreen("collections")
                         1
                     })
+                    .then(literal("doomscroll").executes {
+                        ConfigManager.openScreen("doomscroll")
+                        1
+                    })
                     .then(literal("kuudra").executes {
                         ConfigManager.openScreen("kuudra")
                         1

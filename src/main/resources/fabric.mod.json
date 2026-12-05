@@ -36,6 +36,7 @@
 		"fabric-language-kotlin": "*"
 	},
 	"suggests": {
-		"watermedia": "*"
+		"watermedia": "*",
+		"mcef": ">=2.2.1"
 	}
 }

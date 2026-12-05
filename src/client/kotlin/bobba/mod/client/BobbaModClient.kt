@@ -3,6 +3,7 @@ package bobba.mod.client
 import bobba.mod.client.collections.CoopContributions
 import bobba.mod.client.config.ConfigCommand
 import bobba.mod.client.config.ConfigManager
+import bobba.mod.client.doomscroll.Doomscroll
 import bobba.mod.client.keybinds.KeybindCommands
 import bobba.mod.client.keybinds.KeybindHandler
 import bobba.mod.client.keybinds.Keybinds
@@ -48,6 +49,7 @@ object BobbaModClient : ClientModInitializer {
 		RandomMedia.init()
 		CustomScoreboard.init()
 		CoopContributions.init()
+		Doomscroll.init()
 
 		if (FabricLoader.getInstance().isDevelopmentEnvironment) {
 			TestPartyCommand.register()
